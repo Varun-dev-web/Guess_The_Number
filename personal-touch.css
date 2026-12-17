@@ -1,0 +1,7 @@
+/* A tiny cheerful clubhouse */
+:root { --club-pink:#ffbdd3; --club-ink:#40304c; --club-purple:#7550a8; }
+body { font-family: 'Trebuchet MS', system-ui, sans-serif; }
+button, input, textarea, select { font-family: inherit; }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline:3px solid #d14d8c; outline-offset:3px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; } }
+body { background: radial-gradient(circle at 15% 15%,#fff8c7 0 7%,transparent 7.2%), radial-gradient(circle at 85% 80%,#ffd7e5 0 8%,transparent 8.2%), #e8f3db; } .container { background:#fffaf0; border:3px solid #41374e; border-radius:30px; box-shadow:8px 8px 0 #b6ce9f; } h1 { color:#774c82; } button { background:#774c82; border-radius:18px; } input[type=number] { border-radius:16px; }
